@@ -21,7 +21,8 @@ Tutorial Anaconda and download DAFdiscovery
 
 	h.	SEABORN: type “conda install seaborn”
 
-	i.	Note that with Python users must install libraries to be able to import them into the pipeline in order to use their functions;
+
+		i.	Note that with Python users must install libraries to be able to import them into the pipeline in order to use their functions;
 
 		ii.	Python libraries are pieces of codes that users can include in their programs;
 
