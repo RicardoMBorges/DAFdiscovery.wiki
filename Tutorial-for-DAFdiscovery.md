@@ -77,7 +77,7 @@ columns as the samples
 
 
 
-
+#### General input organization
 ![inputs-01](https://user-images.githubusercontent.com/15653685/175210316-fbde24f7-29d7-45de-a315-3bd9b3270599.png)
 
 ### Running DAFdiscovery
