@@ -80,7 +80,6 @@ columns as the samples
 #### General input organization
 ![inputs-01-01](https://user-images.githubusercontent.com/15653685/175361207-001d0646-e750-4c5b-98ff-e059fa73d6d5.png)
 ---
-
 ### Running DAFdiscovery
 * We recommend users to first open the notebook file "dafDiscovery_General.ipynb"
 	* This notebook will open as a new tab
