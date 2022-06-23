@@ -81,7 +81,22 @@ columns as the samples
 ![inputs-01](https://user-images.githubusercontent.com/15653685/175210316-fbde24f7-29d7-45de-a315-3bd9b3270599.png)
 
 ### Running DAFdiscovery
-* 
+* We recommend users to first open the notebook file "dafDiscovery_General.ipynb"
+	* This notebook will open as a new tab
+* All notebooks are divided into cells and Code cells are the ones that should be used to run the codes
+	* Markdown cells are used for information only and not to run codes
+* Tu run a Code cell, users can use 'Ctrl + Enter' or the button "Run"
+
+1. Dependencies to install
+
+2. Import section
+	2.a. Set the project to use
+	2.b. Import the Metadata.csv file to establish filename order according to Sample IDs
+		2.b.i. this will define the option to be used regarding the available data. 
+		2.b.ii. For e.g. if the user has 'MS_filename' and 'NMR_filename' only, this will direct the user to go for option 2 (work with MS and NMR data
+3. We recommend users delete other options and keep only the one that fits that project in use
+	3.a. Save the notebook file with another name (related to the project in use)
+
 
 
 ### References:
