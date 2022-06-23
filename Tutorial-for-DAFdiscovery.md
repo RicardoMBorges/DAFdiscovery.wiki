@@ -150,11 +150,11 @@ columns as the samples
 
 	4.d. From DAFdiscovery to Cytoscape for Molecular Networks (FBMN-GNPS) when it is available 
 
-		* the file MSinfo_corr_*driver*.csv produced after the application of the STOCSY function in a dataset that contains MS data can be imported as node attributes (in Cytoscape: File -> Import -> Table from File...)
+		* the file 'MSinfo_corr_*driver*.csv', produced after the application of the STOCSY function in a dataset that contains MS data, can be imported as node attributes (in Cytoscape: File -> Import -> Table from File...)
 
-		* this is possible because every correlation value is indexed to the 'row ID' which characterizes each deconvoluted MS-feature
+		* this is possible because every correlation value is indexed to the 'row ID' (cluster-ID in GNPS' output files) which characterizes each deconvoluted MS-feature
 
-		* this is why the user has an FBMN workflow and the required data available, for instance: the *_quant.csv file
+		* this is why the user has to have an FBMN workflow and the required data available, for instance: the *_quant.csv file
 
 
 ### References:
