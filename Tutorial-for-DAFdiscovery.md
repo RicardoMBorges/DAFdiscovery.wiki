@@ -76,10 +76,10 @@ columns as the samples
 ![image](https://user-images.githubusercontent.com/15653685/175099408-83a8b015-7418-4940-91f0-408dfb766321.png)
 
 
-
+---
 #### General input organization
 ![inputs-01-01](https://user-images.githubusercontent.com/15653685/175361207-001d0646-e750-4c5b-98ff-e059fa73d6d5.png)
-
+---
 
 ### Running DAFdiscovery
 * We recommend users to first open the notebook file "dafDiscovery_General.ipynb"
@@ -100,9 +100,11 @@ columns as the samples
 
 		* for e.g. if the user has 'MS_filename' and 'NMR_filename' only, this will direct the user to go for option 2 (work with MS and NMR data)
 
+---
 * We recommend users delete other options and keep only the one that fits that project in use
 
 	* Save the notebook file with another name (related to the project in use)
+---
 
 3. Data fusion
 
