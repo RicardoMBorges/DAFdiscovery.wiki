@@ -90,13 +90,30 @@ columns as the samples
 1. Dependencies to install
 
 2. Import section
+
 	2.a. Set the project to use
+
 	2.b. Import the Metadata.csv file to establish filename order according to Sample IDs
+
 		2.b.i. this will define the option to be used regarding the available data. 
+
 		2.b.ii. For e.g. if the user has 'MS_filename' and 'NMR_filename' only, this will direct the user to go for option 2 (work with MS and NMR data
+
 3. We recommend users delete other options and keep only the one that fits that project in use
+
 	3.a. Save the notebook file with another name (related to the project in use)
 
+4. Dataset fusion
+
+	4.a. 
+
+5. STOCSY calculations
+
+	5.a.
+ 
+	5.b. 
+
+	5.c. 
 
 
 ### References:
