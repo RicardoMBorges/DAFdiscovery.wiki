@@ -84,10 +84,21 @@ columns as the samples
 ![inputs-01-01](https://user-images.githubusercontent.com/15653685/175361207-001d0646-e750-4c5b-98ff-e059fa73d6d5.png)
 ---
 ### Running DAFdiscovery
+
+* Open Jupyter Notebook and navigate to the main folder downloaded from Github
+
+	* tip: save 'DAFdiscovery-main' somewhere of easy access such as 'Documents' or a 'Data' directory available
+
+	* users should be able to see the files from 'DAFdiscovery-main' in the Jupyter Notebook main interface
+
 * We recommend users to first open the notebook file "dafDiscovery_General.ipynb"
+
 	* This notebook will open as a new tab
+
 * All notebooks are divided into cells and Code cells are the ones that should be used to run the codes
+
 	* Markdown cells are used for information only and not to run codes
+
 * To run a Code cell, users can use 'Ctrl + Enter' or the button "Run"
 
 1. Dependencies to install
